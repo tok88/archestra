@@ -117,6 +117,9 @@
   body {
     @apply bg-background text-foreground;
     letter-spacing: var(--tracking-normal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
   }
   /* Fix Shiki syntax highlighting in dark mode - apply dark theme colors from CSS variables */
   .dark [data-streamdown="code-block-body"] span[style*="--shiki-dark"] {

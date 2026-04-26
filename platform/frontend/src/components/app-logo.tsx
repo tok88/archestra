@@ -26,8 +26,10 @@ export function AppLogo({ centered = true }: AppLogoProps) {
 
   if (effectiveLogo) {
     return (
-      <div className={`flex ${centered ? "justify-center" : "pl-8"}`}>
-        <div className="flex flex-col items-center gap-1">
+      <div className={`flex ${centered ? "justify-center" : "pl-2"}`}>
+        <div
+          className={`flex flex-col ${centered ? "items-center" : "items-start"} gap-1`}
+        >
           <Image
             src={effectiveLogo}
             alt="Organization logo"
@@ -47,7 +49,7 @@ export function AppLogo({ centered = true }: AppLogoProps) {
 
   return (
     <div
-      className={`flex items-center gap-2 ${centered ? "justify-center" : "pl-8"}`}
+      className={`flex items-center gap-2 ${centered ? "justify-center" : "pl-2"}`}
     >
       <Image
         src={DEFAULT_APP_LOGO}
